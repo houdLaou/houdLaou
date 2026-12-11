@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Houd Laouaoudja, Computer Science Engineering Student at ESI Algiers" />
+<img src="./header.svg" width="100%" alt="Houd Laouaoudja, Computer Science Engineering Student at ESI Algiers" />
 
 <a href="https://github.com/houdLaou">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=DAA520&center=true&vCenter=true&width=640&lines=Computer+Science+Student+%40+ESI+Algiers;Exploring+Artificial+Intelligence;Building+Software+Solutions;Capture+The+Flag+Player+%F0%9F%9A%A9;Learning+Something+New+Every+Day" alt="Typing SVG" />
@@ -31,7 +31,7 @@
 ## 👨‍💻 About Me
 
 <div align="center">
-  <img src="./assets/about.svg" width="92%" alt="About Houd, as a TypeScript object" />
+  <img src="./about.svg" width="92%" alt="About Houd, as a TypeScript object" />
 </div>
 
 <br/>
@@ -98,7 +98,7 @@
 ## 🚩 CTF & Cybersecurity
 
 <div align="center">
-  <img src="./assets/terminal.svg" width="92%" alt="Terminal: MiniCTF 2026 organized by Shellmates at ESI" />
+  <img src="./terminal.svg" width="92%" alt="Terminal: MiniCTF 2026 organized by Shellmates at ESI" />
 
 <br/><br/>
 
