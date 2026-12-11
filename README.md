@@ -116,16 +116,25 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=houdLaou&show_icons=true&theme=transparent&title_color=DAA520&icon_color=DAA520&text_color=9e9e9e&hide_border=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=houdLaou&layout=compact&theme=transparent&title_color=DAA520&text_color=9e9e9e&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=houdLaou&theme=transparent&ring=DAA520&fire=DAA520&currStreakLabel=DAA520&currStreakNum=9e9e9e&sideNums=9e9e9e&sideLabels=9e9e9e&dates=9e9e9e&hide_border=true" alt="GitHub streak" />
 
-<img src="https://streak-stats.demolab.com?user=houdLaou&theme=transparent&ring=DAA520&fire=DAA520&currStreakLabel=DAA520&currStreakNum=9e9e9e&sideNums=9e9e9e&sideLabels=9e9e9e&dates=9e9e9e&hide_border=true" />
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=houdLaou&bg_color=0d1117&color=DAA520&line=DAA520&point=ffffff&area=true&area_color=DAA520&hide_border=true&title_color=DAA520" width="96%" alt="Contribution activity graph" />
+<img src="https://img.shields.io/github/followers/houdLaou?label=Followers&style=for-the-badge&logo=github&color=DAA520&labelColor=0d1117" alt="Followers" />
+<img src="https://img.shields.io/github/created-at/houdLaou?label=Joined&style=for-the-badge&logo=github&color=DAA520&labelColor=0d1117" alt="Joined" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=houdLaou&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" />
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/DAA520/houdLaou" width="92%" alt="Contribution heatmap" />
 
 </div>
+
+<!-- Optional extras: these public Vercel-hosted cards are often rate-limited.
+     They only work reliably if you self-host them (fork anuraghazra/github-readme-stats,
+     deploy to Vercel with a GitHub token) and swap the domain below.
+<img height="180" src="https://YOUR-DEPLOYMENT.vercel.app/api?username=houdLaou&show_icons=true&theme=transparent&title_color=DAA520&icon_color=DAA520&text_color=9e9e9e&hide_border=true" />
+<img height="180" src="https://YOUR-DEPLOYMENT.vercel.app/api/top-langs/?username=houdLaou&layout=compact&theme=transparent&title_color=DAA520&text_color=9e9e9e&hide_border=true" />
+-->
 
 ---
 
